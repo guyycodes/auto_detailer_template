@@ -1,0 +1,16 @@
+{
+  "name": "Precision Auto Care",
+  "short_name": "Precision Auto",
+  "description": "Mobile auto detailing, PDR, ceramic coating, and windshield repair — we come to you in the Denver metro area.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#0EA5E9",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
