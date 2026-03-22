@@ -77,14 +77,14 @@ export default function Contact() {
       </section>
 
       {/* Contact Form + Info */}
-      <section className="py-32 bg-white">
+      <section className="py-32 bg-white overflow-hidden">
         <div className="container-custom">
           <div
             ref={formObserver.ref}
             className={`grid lg:grid-cols-5 gap-16 animate-fade-up ${formObserver.isVisible ? 'visible' : ''}`}
           >
             {/* Main Content - Estimate Widget */}
-            <div className="lg:col-span-3">
+            <div className="lg:col-span-3 min-w-0">
               <h2 className="text-3xl font-display font-light text-neutral-900 mb-2">
                 Get a Free Estimate
               </h2>
@@ -94,8 +94,8 @@ export default function Contact() {
                 For the most accurate quote, text photos to (303) 555-0199.
               </p>
 
-              <div className="bg-neutral-50 border border-neutral-200 rounded-xl p-4 sm:p-8 overflow-hidden max-w-full">
-                <EstimateWidget id="contact-main-estimate-widget" displayMode="inline" className="w-full max-w-full" />
+              <div className="bg-neutral-50 border border-neutral-200 rounded-xl p-4 sm:p-8 overflow-hidden">
+                <EstimateWidget id="contact-main-estimate-widget" displayMode="inline" className="w-full max-w-full overflow-hidden" />
               </div>
 
               {/* Text Quote Alternative */}

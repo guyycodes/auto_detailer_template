@@ -207,7 +207,7 @@ export default function Home() {
       </section>
 
       {/* ==================== INSTANT ESTIMATE SECTION ==================== */}
-      <section className="relative py-20 bg-neutral-900 border-y border-neutral-800">
+      <section className="relative py-20 bg-neutral-900 border-y border-neutral-800 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-accent-cyan/5 via-transparent to-transparent"></div>
         <div className="container-custom relative z-10">
           <div
@@ -236,8 +236,8 @@ export default function Home() {
             </div>
 
             {/* Right: Widget */}
-            <div className="bg-neutral-800/50 backdrop-blur-sm rounded-xl p-4 sm:p-6 border border-neutral-700 overflow-hidden max-w-full">
-              <EstimateWidget id="home-estimate-widget" displayMode="inline" className="w-full max-w-full" />
+            <div className="min-w-0 bg-neutral-800/50 backdrop-blur-sm rounded-xl p-4 sm:p-6 border border-neutral-700 overflow-hidden">
+              <EstimateWidget id="home-estimate-widget" displayMode="inline" className="w-full max-w-full overflow-hidden" />
             </div>
           </div>
         </div>

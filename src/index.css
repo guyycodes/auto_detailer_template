@@ -186,11 +186,6 @@
   box-sizing: border-box;
 }
 
-/* Prevent horizontal scroll without breaking position:sticky */
-html, body {
-  overflow-x: clip;
-}
-
 /* Bottom padding so footer content isn't hidden behind sticky mobile CTA */
 @media (max-width: 1023px) {
   footer {
