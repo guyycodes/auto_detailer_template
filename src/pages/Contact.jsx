@@ -94,8 +94,8 @@ export default function Contact() {
                 For the most accurate quote, text photos to (303) 555-0199.
               </p>
 
-              <div className="bg-neutral-50 border border-neutral-200 rounded-xl p-8">
-                <EstimateWidget id="contact-main-estimate-widget" displayMode="inline" className="w-full" />
+              <div className="bg-neutral-50 border border-neutral-200 rounded-xl p-4 sm:p-8 overflow-hidden max-w-full">
+                <EstimateWidget id="contact-main-estimate-widget" displayMode="inline" className="w-full max-w-full" />
               </div>
 
               {/* Text Quote Alternative */}
@@ -159,7 +159,7 @@ export default function Contact() {
                 <p className="text-neutral-600 mb-6 font-light">
                   Follow for before/after photos, tips, and special offers
                 </p>
-                <div className="flex gap-3">
+                <div className="flex gap-3 justify-center">
                   {SOCIAL_LINKS.map((social) => {
                     const Icon = social.icon
                     return (
@@ -179,7 +179,7 @@ export default function Contact() {
               </div>
 
               {/* Portal Widget */}
-              <div className="border border-accent-cyan/30 p-8 text-center">
+              <div className="border border-accent-cyan/30 p-8 text-center flex flex-col items-center">
                 <h4 className="text-lg font-medium mb-3 tracking-wide">Client Portal</h4>
                 <p className="text-neutral-500 font-light text-sm mb-4">
                   Access your service history, upcoming appointments, and account details.
@@ -187,7 +187,7 @@ export default function Contact() {
                 <JobPortalWidget
                   id="contact-portal-widget"
                   displayMode="button"
-                  className="w-full flex justify-center"
+                  className="flex justify-center"
                 />
                 <p className="text-neutral-400 text-xs mt-2 tracking-wider uppercase">Client Portal</p>
               </div>

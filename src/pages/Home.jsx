@@ -236,8 +236,8 @@ export default function Home() {
             </div>
 
             {/* Right: Widget */}
-            <div className="bg-neutral-800/50 backdrop-blur-sm rounded-xl p-6 border border-neutral-700">
-              <EstimateWidget id="home-estimate-widget" displayMode="inline" className="w-full" />
+            <div className="bg-neutral-800/50 backdrop-blur-sm rounded-xl p-4 sm:p-6 border border-neutral-700 overflow-hidden max-w-full">
+              <EstimateWidget id="home-estimate-widget" displayMode="inline" className="w-full max-w-full" />
             </div>
           </div>
         </div>
